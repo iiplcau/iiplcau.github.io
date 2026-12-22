@@ -81,7 +81,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2609.15517"
       }
-    ]
+    ],
+    "photo": "gallery/2026-10-emnlp-3.jpg"
   },
   {
     "title": "ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives",
@@ -96,7 +97,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.30197"
       }
-    ]
+    ],
+    "photo": "gallery/2026-10-emnlp-4.jpg"
   },
   {
     "title": "Don't Count the Edits, Judge by the Outcome Alone: Reward-Based Evaluation for Grammatical Error Correction",
@@ -130,7 +132,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2609.15745"
       }
-    ]
+    ],
+    "photo": "gallery/2026-10-emnlp-5.jpg"
   },
   {
     "title": "Detecting and Guiding LLM-Generated Korean Poetry with Interpretable Form-level Features",
@@ -147,7 +150,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.28986"
       }
-    ]
+    ],
+    "photo": "gallery/2026-10-emnlp-6.jpg"
   },
   {
     "title": "Align, Don't Fuse: Structure-Preserving Alignment of Collaborative and Semantic Signals for LLM-Enhanced Recommendation",
@@ -159,7 +163,8 @@
     "tags": [
       "Findings"
     ],
-    "links": []
+    "links": [],
+    "photo": "gallery/2026-10-emnlp-7.jpg"
   },
   {
     "title": "Not Safe for All: Auditing the Dialect Penalty in Text-to-Image Safety Pipelines",
@@ -188,7 +193,8 @@
     "tags": [
       "Oral"
     ],
-    "links": []
+    "links": [],
+    "photo": "gallery/2026-11-cikm-2.jpg"
   },
   {
     "title": "Beyond One-Shot Expansion: Contrastive Evidence Exploration for Multi-Hop Retrieval",
@@ -205,7 +211,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2609.07050"
       }
-    ]
+    ],
+    "photo": "gallery/2026-11-cikm-3.jpg"
   },
   {
     "title": "IterCOMP: Reasoning-aware Adaptive Prompt Compression for Multi-hop Question Answering",
@@ -220,7 +227,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2026.acl-long.1559/"
       }
-    ]
+    ],
+    "photo": "gallery/2026-07-acl-1.jpg"
   },
   {
     "title": "FairQE: Multi-Agent Framework for Mitigating Gender Bias in Translation Quality Estimation",
@@ -235,7 +243,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2026.acl-long.1757/"
       }
-    ]
+    ],
+    "photo": "gallery/2026-07-acl-2.jpg"
   },
   {
     "title": "Before Forgetting, Learn to Remember: Revisiting Foundational Learning Failures in LVLM Unlearning Benchmarks",
@@ -252,7 +261,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2026.findings-acl.1701/"
       }
-    ]
+    ],
+    "photo": "gallery/2026-07-acl-3.jpg"
   },
   {
     "title": "Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs",
@@ -269,7 +279,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2026.findings-acl.1784/"
       }
-    ]
+    ],
+    "photo": "gallery/2026-07-acl-4.jpg"
   },
   {
     "title": "HyCal: A Training-Free Prototype Calibration Method for Cross-Discipline Few-Shot Class-Incremental Learning",
@@ -284,7 +295,8 @@
         "label": "Page",
         "url": "https://cvpr.thecvf.com/virtual/2026/poster/39806"
       }
-    ]
+    ],
+    "photo": "gallery/2026-06-cvpr-1.jpg"
   },
   {
     "title": "Steering LLMs toward Korean Local Speech: Iterative Refinement Framework for Faithful Dialect Translation",
@@ -299,7 +311,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2026.lrec-1.256/"
       }
-    ]
+    ],
+    "photo": "gallery/2026-05-lrec-4.jpg"
   },
   {
     "title": "Erase Persona, Forget Lore: Benchmarking Multimodal Copyright Unlearning in Large Vision Language Models",
@@ -331,7 +344,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2026.lrec-1.867/"
       }
-    ]
+    ],
+    "photo": "gallery/2026-05-lrec-3.jpg"
   },
   {
     "title": "CRiT-QA: Evaluating Multi-hop Reasoning with Counterfactual Chains and Distractor Traps",
@@ -378,7 +392,8 @@
         "label": "Paper",
         "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37499"
       }
-    ]
+    ],
+    "photo": "gallery/2026-01-aaai-3.jpg"
   },
   {
     "title": "RefLens: End-to-End Evidence-Grounded Citation Verification with LLM Agents",
@@ -395,7 +410,8 @@
         "label": "Paper",
         "url": "https://ojs.aaai.org/index.php/AAAI/article/view/42361"
       }
-    ]
+    ],
+    "photo": "gallery/2026-01-aaai-5.jpg"
   },
   {
     "title": "Position on LLM-Assisted Peer Review: Addressing Reviewer Gap through Mentoring and Feedback",
@@ -410,7 +426,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2601.09182"
       }
-    ]
+    ],
+    "photo": "gallery/2026-01-aaai-4.jpg"
   },
   {
     "title": "CoBA: Counterbias Text Augmentation for Mitigating Various Spurious Correlations via Semantic Triples",
@@ -442,7 +459,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2025.findings-emnlp.1072/"
       }
-    ]
+    ],
+    "photo": "gallery/2025-11-emnlp-3.jpg"
   },
   {
     "title": "Beyond Single-User Dialogue: Assessing Multi-User Dialogue State Tracking Capabilities of Large Language Models",
@@ -476,7 +494,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2025.findings-emnlp.1199/"
       }
-    ]
+    ],
+    "photo": "gallery/2025-11-emnlp-4.jpg"
   },
   {
     "title": "Query, Decompose, Compress: Structured Query Expansion for Efficient Multi-Hop Retrieval",
@@ -491,7 +510,8 @@
         "label": "Paper",
         "url": "https://dl.acm.org/doi/10.1145/3746252.3760968"
       }
-    ]
+    ],
+    "photo": "gallery/2025-11-cikm-2.jpg"
   },
   {
     "title": "VolDoGer: LLM-assisted Datasets for Domain Generalization in Vision-Language Tasks",
@@ -506,7 +526,8 @@
         "label": "Paper",
         "url": "https://openaccess.thecvf.com/content/ICCV2025W/CDEL/html/Choi_VolDoGer_LLM-assisted_Datasets_for_Domain_Generalization_in_Vision-Language_Tasks_ICCVW_2025_paper.html"
       }
-    ]
+    ],
+    "photo": "gallery/2025-10-iccv-2.jpg"
   },
   {
     "title": "Medal Matters: Probing LLMs’ Failure Cases Through Olympic Rankings",
@@ -521,7 +542,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2409.06518"
       }
-    ]
+    ],
+    "photo": "gallery/2025-10-colm-1.jpg"
   },
   {
     "title": "XTag-CLIP: Robust and Reliable Thyroid Scar Analysis with Limited Data via Cross-Attention",
@@ -536,7 +558,8 @@
         "label": "Paper",
         "url": "https://link.springer.com/chapter/10.1007/978-3-032-09569-5_15"
       }
-    ]
+    ],
+    "photo": "gallery/2025-09-miccai-4.jpg"
   },
   {
     "title": "Delving into Multilingual Ethical Bias: The MSQAD with Statistical Hypothesis Tests for Large Language Models",
@@ -551,7 +574,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2025.acl-long.15/"
       }
-    ]
+    ],
+    "photo": "gallery/2025-07-acl-3.jpg"
   },
   {
     "title": "Plug-in and Fine-tuning: Bridging the Gap between Small Language Models and Large Language Models",
@@ -566,7 +590,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2025.acl-long.271/"
       }
-    ]
+    ],
+    "photo": "gallery/2025-07-acl-1.jpg"
   },
   {
     "title": "Making Sense of Korean Sentences: A Comprehensive Evaluation of LLMs through KoSEnd Dataset",
@@ -581,7 +606,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2025.acl-srw.29/"
       }
-    ]
+    ],
+    "photo": "gallery/2025-07-acl-2.jpg"
   },
   {
     "title": "See-Saw Modality Balance: See Gradient, and Sew Impaired Vision-Language Balance to Mitigate Dominant Modality Bias",
@@ -598,7 +624,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2025.naacl-long.222/"
       }
-    ]
+    ],
+    "photo": "gallery/2025-05-naacl-1.jpg"
   },
   {
     "title": "Hypergraph Temporal Multi-behavior Recommendation",
@@ -630,7 +657,8 @@
         "label": "Paper",
         "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35380"
       }
-    ]
+    ],
+    "photo": "gallery/2025-02-aaai-1.jpg"
   },
   {
     "title": "Rank-O-ToM: Unlocking Emotional Nuance Ranking to Enhance Affective Theory-of-Mind",
@@ -647,7 +675,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2503.16461"
       }
-    ]
+    ],
+    "photo": "gallery/2025-02-aaai-2.jpg"
   },
   {
     "title": "Enhancing Domain Generalization Performance in Low-Resource Setting via External Dataset and Pseudo Labeling with Sentence-BERT",
@@ -707,7 +736,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2024.emnlp-main.1/"
       }
-    ]
+    ],
+    "photo": "gallery/2024-11-emnlp-1.jpg"
   },
   {
     "title": "Multi-News+: Cost-efficient Dataset Cleansing via LLM-based Data Annotation",
@@ -737,7 +767,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2024.emnlp-main.907/"
       }
-    ]
+    ],
+    "photo": "gallery/2024-11-emnlp-2.jpg"
   },
   {
     "title": "DIAL: Dense Image-text ALignment for Weakly Supervised Semantic Segmentation",
@@ -752,7 +783,8 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2409.15801"
       }
-    ]
+    ],
+    "photo": "gallery/2024-10-eccv-3.jpg"
   },
   {
     "title": "Don't be a Fool: Pooling Strategies in Offensive Language Detection from User-Intended Adversarial Attacks",
@@ -769,7 +801,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2024.findings-naacl.219/"
       }
-    ]
+    ],
+    "photo": "gallery/2024-06-naacl-1.jpg"
   },
   {
     "title": "Enhancing Effectiveness and Robustness in a Low-Resource Regime via Decision-Boundary-aware Data Augmentation",
@@ -820,7 +853,8 @@
         "label": "Paper",
         "url": "https://openreview.net/forum?id=bNxB3Yd3Pd"
       }
-    ]
+    ],
+    "photo": "gallery/2024-03-iclr-1.jpg"
   },
   {
     "title": "GPTs Are Multilingual Annotators for Sequence Generation Tasks",
@@ -837,7 +871,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2024.findings-eacl.2/"
       }
-    ]
+    ],
+    "photo": "gallery/2024-03-eacl-3.jpg"
   },
   {
     "title": "AutoAugment Is What You Need: Enhancing Rule-based Augmentation Methods in Low-resource Regimes",
@@ -852,7 +887,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2024.eacl-srw.1/"
       }
-    ]
+    ],
+    "photo": "gallery/2024-03-eacl-2.jpg"
   },
   {
     "title": "See, caption, cluster: Large-scale image analysis using captioning and topic modeling",
@@ -882,7 +918,8 @@
         "label": "PDF",
         "url": "https://openaccess.thecvf.com/content/WACV2024/papers/Kwon_Learning_to_Detour_Shortcut_Mitigating_Augmentation_for_Weakly_Supervised_Semantic_WACV_2024_paper.pdf"
       }
-    ]
+    ],
+    "photo": "gallery/2024-01-wacv-3.jpg"
   },
   {
     "title": "Focus on the Core: Efficient Attention via Pruned Token Compression for Document Classification",
@@ -899,7 +936,8 @@
         "label": "Paper",
         "url": "https://aclanthology.org/2023.findings-emnlp.909/"
       }
-    ]
+    ],
+    "photo": "gallery/2023-12-emnlp-4.jpg"
   },
   {
     "title": "Enhancing Noisy Label Facial Expression Recognition with Split and Merge Consistency Regularization",
